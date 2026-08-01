@@ -44,11 +44,6 @@ export const api = {
   // Projects
   async getProjects(): Promise<Project[]> {
     const projects = await dbService.getAllProjects();
-    if (projects.length === 0) {
-      // Auto seed benchmark dataset on first load
-      await this.loadBenchmarkData();
-      return await dbService.getAllProjects();
-    }
     return projects.sort((a, b) => new Date(b.uploaded_at).getTime() - new Date(a.uploaded_at).getTime());
   },
 

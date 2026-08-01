@@ -8,7 +8,8 @@ describe('API Service Integration Tests', () => {
     await dbService.clearAllData();
   });
 
-  it('should auto-seed benchmark dataset on getProjects if storage is empty', async () => {
+  it('should seed benchmark dataset on loadBenchmarkData call', async () => {
+    await api.loadBenchmarkData();
     const projects = await api.getProjects();
     expect(projects.length).toBeGreaterThan(0);
     const projNames = projects.map(p => p.name);
