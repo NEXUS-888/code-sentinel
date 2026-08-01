@@ -1,73 +1,56 @@
-# Welcome to your Lovable project
+# Code Sentinel
 
-## Project info
+Code Sentinel is an advanced code similarity, plagiarism detection, and project integrity analysis platform designed for hackathons, academic environments, and code reviews. It analyzes project submissions, calculates code similarity indices, monitors Git commit telemetry, and flags suspicious project pairs.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## 🚀 Key Features
 
-## How can I edit this code?
+- **📊 Central Dashboard**: Quick metrics on total project submissions, suspicious pairs, average similarity rates, and system alerts.
+- **📁 Project Explorer**: Comprehensive breakdown of uploaded projects, detected programming languages, file counts, and commit histories.
+- **🔍 Suspicious Pair Detection**: Automatic identification of high-similarity project pairs with similarity percentages and risk scoring.
+- **⚔️ Side-by-Side Comparison**: Side-by-side file comparison viewer to inspect matching code segments, syntax tree similarity, and commit distribution.
+- **📈 Git Telemetry Analysis**: Detects anomalous coding behaviors, such as massive single-commit code dumps vs. natural development progression.
+- **📤 Easy Project Ingestion**: Upload repositories or compressed archives for automated scanning.
 
-There are several ways of editing your application.
+## 🛠 Tech Stack
 
-**Use Lovable**
+- **Frontend**: React 18, TypeScript, Vite
+- **UI Components & Styling**: Tailwind CSS, shadcn/ui, Radix UI Primitives, Lucide Icons
+- **State & Data Fetching**: TanStack React Query, React Router DOM
+- **Charts & Metrics**: Recharts
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## 🏁 Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
 
-**Use your preferred IDE**
+Ensure you have Node.js (v18 or higher) and npm/bun installed.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Installation
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+1. **Clone the repository**:
+   ```bash
+   git clone <repository-url>
+   cd code-sentinel
+   ```
 
-Follow these steps:
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+3. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+4. Open your browser and navigate to `http://localhost:8080`.
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 📜 Available Scripts
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+- `npm run dev` - Starts the Vite development server.
+- `npm run build` - Builds the application for production output.
+- `npm run preview` - Locally preview the production build.
+- `npm run lint` - Runs ESLint code quality checks.
 
-**Edit a file directly in GitHub**
+## 📄 License
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This project is licensed under the MIT License.
